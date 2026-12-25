@@ -1,0 +1,6 @@
+{
+  "name": "H3 Colab Studio",
+  "description": "Set up, troubleshoot, and direct MiniMax H3 (Ref2VA) video and audio generation on Google Colab GPUs through a secure Cloudflare tunnel bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

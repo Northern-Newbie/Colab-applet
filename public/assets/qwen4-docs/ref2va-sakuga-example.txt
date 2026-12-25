@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the anime girl whose full appearance is defined by <Picture 1>: long dark brown hair with white inner streaks, pink eyes, a white cap with a pink heart emblem, a black choker, a red gemstone pendant necklace, a pink-and-white zip-up jacket worn open, and a dark brown swimsuit with white and pink accents. Her face, hair, and outfit colors are fully preserved from <Picture 1>.
+
+summary:
+[reference generation] The target video is a 5.17-second anime shot rendered in modern TV sakuga style. <Subject 1> is seated on a tropical beach covered in a thick, glossy dark-brown chocolate-like sludge. She turns her head toward the camera with wind blowing her hair, then delivers a determined Japanese line. The environment, character design, and color palette are fully preserved from <Picture 1>.
+
+retention_analysis:
+<Subject 1>: fully_preserved - the character's face, hair color and style, cap, choker, necklace, jacket, and swimsuit are taken directly from <Picture 1> and rendered without alteration.
+
+detailed_description:
+The target video is rendered in high-contrast 2D Japanese anime sakuga style with crisp dark-brown ink linework, flat two-tone cel shading, rim-lit hair highlights, and dynamic animation on twos shifting to fluid ones during peak impact. The background uses watercolor-style tropical beach plates with palm trees, turquoise ocean, and bright sky.
+
+[Shot 1] Medium close-up, eye-level camera. <Subject 1> is seated on the beach, her body and face partially covered in the thick glossy dark-brown sludge from <Picture 1>. Dark chocolate droplets fall slowly around her. Her long dark hair with white inner streaks drifts gently in a warm ocean breeze. The pink-and-white jacket hangs open. Her pink eyes are half-lidded, gaze lowered. The camera holds steady for a beat, capturing the stillness of the sludge-covered scene.
+
+[Shot 2] At 00:01.500
+The camera begins a slow push-in toward <Subject 1>'s face. A stronger gust of wind sweeps across the beach, lifting and flowing her long hair dramatically to the side. Her hair strands animate with fluid sakuga motion, individual locks catching rim light. She blinks slowly, her pink eyes shifting from lowered to focused. The sludge on her skin glistens under the sunlight.
+
+[Shot 3] At 00:02.800
+Close-up on <Subject 1>'s face. She turns her head toward the camera with a sharp, deliberate motion. Her expression shifts from neutral to determined: eyebrows narrow, pink eyes sharpen, lips press into a firm line. The wind continues to whip her hair across her face. The camera locks onto her eyes. She lifts her chin slightly.
+
+[Shot 4] At 00:03.600
+Tight close-up, her face fills the frame. <Subject 1> (S1) narrows her eyes, leans forward, and speaks in a crisp, youthful Japanese female voice: <d>[Japanese] 絶対に諦めないから！</d> Her mouth forms the words in sync with the line. After speaking, she holds a determined expression, eyes locked on the camera, wind still moving her hair. The chocolate sludge drips slowly in the background.
+
+[Shot 5] At 00:04.500
+The camera holds on <Subject 1>'s determined face for the final beat. Her hair settles slightly as the wind subsides. She blinks once, maintaining eye contact with a resolute gaze. The tropical beach background remains soft and out of focus. The shot ends on her steady, confident expression.
+
+overall_soundscape:
+Ocean waves rolling gently in the distance throughout. Wind gusts that intensify at Shot 2 and Shot 3, with fabric flapping from <Subject 1>'s open jacket. Wet sludge dripping sounds during the quieter moments. A sharp fabric rustle as <Subject 1> turns her head at Shot 3. Her spoken line is clear and forward-mixed at Shot 4.
+
+non_diegetic_music:
+A short, punchy anime opening-style rock guitar riff kicks in at Shot 2 with driving drums, building energy toward Shot 3. At Shot 4, the music hits a decisive accent on her spoken line, then sustains a bright, determined chord through Shot 5. The track is upbeat and heroic, matching the sakuga tone.
